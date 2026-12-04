@@ -204,7 +204,7 @@ window.APEXWARE_GAMES = [
     title: "Baraholka PRO",
     subtitle: "Flea Market & Auto/Realty Haggling Sim",
     description:
-      "Mobile-first marketplace negotiation simulator with 72 real-photo listings (18 cars incl. supercars, 6 apartments, tech & everyday items), VIN/registry/IMEI inspection mini-games, procedural multi-round chats, Career Buyer mode, and UA/EN + UAH/EUR.",
+      "Mobile-first marketplace negotiation simulator with 89 real-photo listings (23 cars, 8 flats, genuine & scammer traps, aggressive sellers), VIN/registry/IMEI checks, Career Mode, and UA/EN + UAH/EUR.",
     category: "simulation",
     status: "LIVE",
     icon: "./assets/icons/baraholka-pro.jpeg",
@@ -217,14 +217,14 @@ window.APEXWARE_GAMES = [
     pageUrl: "https://trysmthnew993.github.io/baraholka-game/",
     repoUrl: "https://github.com/TrySmthNew993/baraholka-game",
     secondaryLink: null,
-    tags: ["Simulation", "72 Listings", "Supercars & Flats", "Career Mode", "UA / EN"]
+    tags: ["Simulation", "89 Listings", "Supercars & Scams", "Career Mode", "UA / EN"]
   },
   {
     id: "baraholka-gemini",
     title: "Baraholka PRO [Gemini AI]",
     subtitle: "AI Free-Text Marketplace Sim",
     description:
-      "Gemini AI edition of Baraholka PRO: type anything to negotiate with 72 unique AI-roleplayed sellers (cars, supercars, flats, tech), plus VIN/registry/IMEI checks & Career Mode. Bring your own free Gemini API key.",
+      "AI-powered edition of Baraholka PRO: type anything to negotiate with 89 AI-roleplayed sellers (incl. aggressive sellers & 10 scammer traps), VIN/registry/IMEI checks & Career Mode. Supports Gemini, Groq, OpenRouter, OpenAI.",
     category: "simulation",
     status: "LIVE",
     icon: "./assets/icons/baraholka-pro.jpeg",
@@ -237,6 +237,6 @@ window.APEXWARE_GAMES = [
     pageUrl: "https://trysmthnew993.github.io/baraholka-gemini/",
     repoUrl: "https://github.com/TrySmthNew993/baraholka-gemini",
     secondaryLink: null,
-    tags: ["Gemini AI", "Free-Text Chat", "72 Listings", "Supercars & Flats", "BYOK"]
+    tags: ["Gemini / Groq AI", "Free-Text Chat", "89 Listings", "Scam Traps", "BYOK"]
   }
 ];
