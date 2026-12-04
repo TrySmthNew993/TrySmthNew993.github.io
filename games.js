@@ -202,21 +202,21 @@ window.APEXWARE_GAMES = [
   {
     id: "baraholka-pro",
     title: "Baraholka PRO",
-    subtitle: "Flea Market Haggling Simulator",
+    subtitle: "Flea Market & Auto/Realty Haggling Sim",
     description:
-      "Mobile-first second-hand marketplace chat simulator with 30 real-photo listings, unique seller personalities, branching negotiations, mood meters, 8 endings, and UA/EN + UAH/EUR support.",
+      "Mobile-first marketplace negotiation simulator with 65 real-photo listings (11 cars, 6 apartments, tech & everyday items), VIN/registry/IMEI inspection mini-games, procedural multi-round chats, Career Buyer mode, and UA/EN + UAH/EUR.",
     category: "simulation",
     status: "LIVE",
     icon: "./assets/icons/baraholka-pro.jpeg",
     iconSlot: {
       code: "10",
       monogram: "BP",
-      accent: "#23e5db",
+      accent: "#000000",
       hint: "ICON SLOT"
     },
     pageUrl: "https://trysmthnew993.github.io/baraholka-game/",
     repoUrl: "https://github.com/TrySmthNew993/baraholka-game",
     secondaryLink: null,
-    tags: ["Simulation", "Negotiation", "Mobile-First", "30 Items", "UA / EN"]
+    tags: ["Simulation", "65 Listings", "Cars & Flats", "Career Mode", "UA / EN"]
   }
 ];
