@@ -198,5 +198,25 @@ window.APEXWARE_GAMES = [
     repoUrl: "https://github.com/TrySmthNew993/zachep-bunker",
     secondaryLink: null,
     tags: ["Three.js", "First-Person", "Train Surfing", "Bunker", "Retro 3D", "Zero Alloc"]
+  },
+  {
+    id: "baraholka-pro",
+    title: "Baraholka PRO",
+    subtitle: "Flea Market Haggling Simulator",
+    description:
+      "Mobile-first second-hand marketplace chat simulator with 30 real-photo listings, unique seller personalities, branching negotiations, mood meters, 8 endings, and UA/EN + UAH/EUR support.",
+    category: "simulation",
+    status: "LIVE",
+    icon: "./assets/icons/baraholka-pro.jpeg",
+    iconSlot: {
+      code: "10",
+      monogram: "BP",
+      accent: "#23e5db",
+      hint: "ICON SLOT"
+    },
+    pageUrl: "https://trysmthnew993.github.io/baraholka-game/",
+    repoUrl: "https://github.com/TrySmthNew993/baraholka-game",
+    secondaryLink: null,
+    tags: ["Simulation", "Negotiation", "Mobile-First", "30 Items", "UA / EN"]
   }
 ];
