@@ -218,5 +218,25 @@ window.APEXWARE_GAMES = [
     repoUrl: "https://github.com/TrySmthNew993/baraholka-game",
     secondaryLink: null,
     tags: ["Simulation", "72 Listings", "Supercars & Flats", "Career Mode", "UA / EN"]
+  },
+  {
+    id: "baraholka-gemini",
+    title: "Baraholka PRO [Gemini AI]",
+    subtitle: "AI Free-Text Marketplace Sim",
+    description:
+      "Gemini AI edition of Baraholka PRO: type anything to negotiate with 72 unique AI-roleplayed sellers (cars, supercars, flats, tech), plus VIN/registry/IMEI checks & Career Mode. Bring your own free Gemini API key.",
+    category: "simulation",
+    status: "LIVE",
+    icon: "./assets/icons/baraholka-pro.jpeg",
+    iconSlot: {
+      code: "11",
+      monogram: "BG",
+      accent: "#23e5db",
+      hint: "ICON SLOT"
+    },
+    pageUrl: "https://trysmthnew993.github.io/baraholka-gemini/",
+    repoUrl: "https://github.com/TrySmthNew993/baraholka-gemini",
+    secondaryLink: null,
+    tags: ["Gemini AI", "Free-Text Chat", "72 Listings", "Supercars & Flats", "BYOK"]
   }
 ];
