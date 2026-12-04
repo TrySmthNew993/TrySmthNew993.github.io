@@ -204,7 +204,7 @@ window.APEXWARE_GAMES = [
     title: "Baraholka PRO",
     subtitle: "Flea Market & Auto/Realty Haggling Sim",
     description:
-      "Mobile-first marketplace negotiation simulator with 65 real-photo listings (11 cars, 6 apartments, tech & everyday items), VIN/registry/IMEI inspection mini-games, procedural multi-round chats, Career Buyer mode, and UA/EN + UAH/EUR.",
+      "Mobile-first marketplace negotiation simulator with 72 real-photo listings (18 cars incl. supercars, 6 apartments, tech & everyday items), VIN/registry/IMEI inspection mini-games, procedural multi-round chats, Career Buyer mode, and UA/EN + UAH/EUR.",
     category: "simulation",
     status: "LIVE",
     icon: "./assets/icons/baraholka-pro.jpeg",
@@ -217,6 +217,6 @@ window.APEXWARE_GAMES = [
     pageUrl: "https://trysmthnew993.github.io/baraholka-game/",
     repoUrl: "https://github.com/TrySmthNew993/baraholka-game",
     secondaryLink: null,
-    tags: ["Simulation", "65 Listings", "Cars & Flats", "Career Mode", "UA / EN"]
+    tags: ["Simulation", "72 Listings", "Supercars & Flats", "Career Mode", "UA / EN"]
   }
 ];
