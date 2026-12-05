@@ -238,5 +238,25 @@ window.APEXWARE_GAMES = [
     repoUrl: "https://github.com/TrySmthNew993/baraholka-gemini",
     secondaryLink: null,
     tags: ["Gemini / Groq AI", "Free-Text Chat", "89 Listings", "Scam Traps", "BYOK"]
+  },
+  {
+    id: "gta-olx-car-flipper",
+    title: "АвтоПерекуп: Тіньовий OLX",
+    subtitle: "GTA × OLX Car Flipping Sim",
+    description:
+      "Mobile-first car flipping & crime tycoon combining GTA-style cars with a virtual OLX marketplace. Inspect VINs, haggle in chat, restore & tune cars in your garage, run shadow lockpick jobs, forge VINs, and dodge police raids.",
+    category: "simulation",
+    status: "LIVE",
+    icon: "./assets/icons/gta-olx-car-flipper.svg",
+    iconSlot: {
+      code: "12",
+      monogram: "AO",
+      accent: "#000000",
+      hint: "ICON SLOT"
+    },
+    pageUrl: "https://trysmthnew993.github.io/gta-olx-car-flipper/",
+    repoUrl: "https://github.com/TrySmthNew993/gta-olx-car-flipper",
+    secondaryLink: null,
+    tags: ["Simulation", "GTA × OLX", "Haggling & Tuning", "Shadow Jobs", "Mobile-First"]
   }
 ];

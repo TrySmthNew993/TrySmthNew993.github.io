@@ -17,6 +17,7 @@ A minimalistic, dark frost glass game library linking live playable browser buil
 - **UltraQuake** — Kinetic Retro-Cyber Browser FPS ([Play Live](https://trysmthnew993.github.io/bloodcore-ultraquake/) · [Repo](https://github.com/TrySmthNew993/bloodcore-ultraquake))
 - **Rooftop Vertigo** — 3D Urban Exploration & Roofing Simulator ([Play Live](https://trysmthnew993.github.io/rooftop-vertigo/) · [Repo](https://github.com/TrySmthNew993/rooftop-vertigo))
 - **Zachep // Object-47** — 3D Train Surfing & Bunker Infiltration ([Play Live](https://trysmthnew993.github.io/zachep-bunker/) · [Repo](https://github.com/TrySmthNew993/zachep-bunker))
+- **АвтоПерекуп: Тіньовий OLX** — GTA × OLX Car Flipping Sim ([Play Live](https://trysmthnew993.github.io/gta-olx-car-flipper/) · [Repo](https://github.com/TrySmthNew993/gta-olx-car-flipper))
 
 ---
 
