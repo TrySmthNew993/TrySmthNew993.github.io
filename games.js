@@ -242,9 +242,9 @@ window.APEXWARE_GAMES = [
   {
     id: "gta-olx-car-flipper",
     title: "АвтоПерекуп: Тіньовий OLX",
-    subtitle: "30 Real Cars × OLX Car Flipping Sim",
+    subtitle: "46 Real Cars × Multi-Stage Heist Sim",
     description:
-      "Mobile-first car flipping & crime tycoon with 30 real-photo cars (Rolls-Royce, Cadillac, Mercedes-Maybach, Bentley, Ferrari, Lamborghini) on a virtual OLX marketplace. Inspect VINs, haggle in chat, tune cars, run shadow lockpick jobs, forge VINs, and dodge police raids.",
+      "Mobile-first car flipping & crime tycoon with 46 real-photo cars (Rolls-Royce, Bentley, Maybach, Cadillac, Ferrari, Lamborghini, McLaren). Inspect VINs, haggle in chat, beat 4-stage security heists (key cloning, alarm wires, GPS jammer, lockpick), choose career origins, and complete VIP contracts.",
     category: "simulation",
     status: "LIVE",
     icon: "./assets/icons/gta-olx-car-flipper.svg",
@@ -257,6 +257,6 @@ window.APEXWARE_GAMES = [
     pageUrl: "https://trysmthnew993.github.io/gta-olx-car-flipper/",
     repoUrl: "https://github.com/TrySmthNew993/gta-olx-car-flipper",
     secondaryLink: null,
-    tags: ["Simulation", "30 Real Cars", "Luxury & Supercars", "OLX Haggling", "Mobile-First"]
+    tags: ["Simulation", "46 Real Cars", "4-Stage Heists", "Origins & Contracts", "Mobile-First"]
   }
 ];
