@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#FFFFFF" />
+
+  <!-- Angled arched basket handle -->
+  <path
+    fill="#000000"
+    d="M 152 204
+       L 196 128
+       C 202 117 213 112 226 112
+       L 286 112
+       C 299 112 310 117 316 128
+       L 360 204
+       L 328 204
+       L 292 142
+       L 220 142
+       L 184 204
+       Z"
+  />
+
+  <!-- Basket top rim -->
+  <rect x="92" y="198" width="328" height="32" rx="11" fill="#000000" />
+
+  <!-- Tapered basket body -->
+  <path
+    fill="#000000"
+    d="M 112 242
+       L 400 242
+       L 374 374
+       C 371 388 359 398 345 398
+       L 167 398
+       C 153 398 141 388 138 374
+       Z"
+  />
+
+  <!-- Crisp barcode cutouts inside basket -->
+  <rect x="172" y="274" width="24" height="90" rx="7" fill="#FFFFFF" />
+  <rect x="214" y="274" width="14" height="90" rx="6" fill="#FFFFFF" />
+  <rect x="246" y="274" width="30" height="90" rx="7" fill="#FFFFFF" />
+  <rect x="294" y="274" width="14" height="90" rx="6" fill="#FFFFFF" />
+  <rect x="326" y="274" width="16" height="90" rx="6" fill="#FFFFFF" />
+</svg>

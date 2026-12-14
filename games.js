@@ -258,5 +258,25 @@ window.APEXWARE_GAMES = [
     repoUrl: "https://github.com/TrySmthNew993/gta-olx-car-flipper",
     secondaryLink: null,
     tags: ["Simulation", "46 Real Cars", "4-Stage Heists", "Origins & Contracts", "Mobile-First"]
+  },
+  {
+    id: "mercadona-sim",
+    title: "CAJERO! — Mercadona Sim",
+    subtitle: "Checkout Cashier & Shop Career Sim",
+    description:
+      "Browser-based Mercadona shop worker simulator: scan groceries on the moving belt inside the perfect zone, process card taps and exact cash change, earn promotions from Trainee to Regional Director, or branch off to run your own Mi Mercado shop.",
+    category: "simulation",
+    status: "LIVE",
+    icon: "./assets/icons/mercadona-sim.svg",
+    iconSlot: {
+      code: "13",
+      monogram: "MS",
+      accent: "#000000",
+      hint: "ICON SLOT"
+    },
+    pageUrl: "https://trysmthnew993.github.io/mercadona-sim/",
+    repoUrl: "https://github.com/TrySmthNew993/mercadona-sim",
+    secondaryLink: null,
+    tags: ["Simulation", "Cashier Career", "Tycoon Mode", "Web Audio SFX", "Zero Dependencies"]
   }
 ];
